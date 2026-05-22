@@ -1,0 +1,18 @@
+{
+  "pythonVersion": "3.9",
+  "pythonPlatform": "Darwin",
+  "executionEnvironments": [
+    {
+      "root": "briefify-backend",
+      "pythonVersion": "3.9",
+      "extraPaths": [
+        "briefify-backend/venv/lib/python3.9/site-packages"
+      ]
+    }
+  ],
+  "extraPaths": [
+    "briefify-backend/venv/lib/python3.9/site-packages",
+    "briefify-backend"
+  ],
+  "reportMissingImports": "warning"
+}
