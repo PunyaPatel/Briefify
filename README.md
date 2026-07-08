@@ -15,7 +15,7 @@ Briefify is a powerful, local-first meeting transcription and analysis tool. It 
 
 ```mermaid
 graph TD
-    A[Frontend: Next.js 16 + Tailwind v4] -->|POST Audio (up to 200MB)| B(FastAPI Backend)
+    A[Frontend: Next.js 16 + Tailwind v4] -->|POST Audio max 200MB| B(FastAPI Backend)
     B --> C{ML Pipeline}
     C -->|Transcription| D[OpenAI Whisper]
     C -->|Diarization| E[Pyannote.audio]
